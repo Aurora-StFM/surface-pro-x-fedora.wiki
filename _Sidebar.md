@@ -1,0 +1,16 @@
+**[Home](Home)**
+
+- [Building](Building)
+- [Building on Windows (WSL)](Building-on-Windows-(WSL))
+- [Installation](Installation)
+- [Hardware](Hardware)
+  - [Touch and pen](Touch-and-pen)
+  - [Sensors](Sensors)
+  - [Audio](Audio)
+- [Updating](Updating)
+- [Troubleshooting](Troubleshooting)
+- [How the kit works](How-the-kit-works)
+- [Roadmap](Roadmap)
+- [Development](Development)
+  - [Handover](Handover)
+  - [Hardware findings](Hardware-findings)
