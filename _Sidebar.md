@@ -14,3 +14,4 @@
 - [Development](Development)
   - [Handover](Handover)
   - [Hardware findings](Hardware-findings)
+  - [USB C and DisplayPort](USB-C-and-DisplayPort)

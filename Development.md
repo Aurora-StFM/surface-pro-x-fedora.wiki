@@ -6,5 +6,7 @@ and the current state of the work. Contributors and AI agents should also read
   and the most recent work, for picking things up in a new session.
 - **[Hardware findings](Hardware-findings):** what the Windows exports,
   ACPI tables and driver files showed, and what was tested on Linux.
+- **[USB-C and DisplayPort](USB-C-and-DisplayPort):** the embedded
+  controller's USB-C events, for external displays.
 
 The prioritised to-do list is the [Roadmap](Roadmap).
