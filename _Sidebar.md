@@ -7,6 +7,7 @@
   - [Touch and pen](Touch-and-pen)
   - [Sensors](Sensors)
   - [Audio](Audio)
+  - [Power profiles](Power-profiles)
 - [Updating](Updating)
 - [Troubleshooting](Troubleshooting)
 - [How the kit works](How-the-kit-works)
